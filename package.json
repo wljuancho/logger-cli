@@ -1,0 +1,16 @@
+{
+  "name": "logger-cli",
+  "version": "1.0.0",
+  "description": "Sistema de logging con colores para consola usando chalk",
+  "main": "src/app.js",
+  "scripts": {
+    "start": "node src/app.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": ["logger", "cli", "chalk", "logging"],
+  "author": "Aprendiz SENA",
+  "license": "ISC",
+  "dependencies": {
+    "chalk": "^4.1.2"
+  }
+}
